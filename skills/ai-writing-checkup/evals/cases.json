@@ -1,0 +1,297 @@
+[
+  {
+    "id": "E01",
+    "genre": "公众号",
+    "note": "README_BEFORE：四类命中同现",
+    "text": "一句话：做内容的核心在于认知差。不是先有了流量才产生信任，而是信任先成立了，流量才不会白白流失。\n\n我们要把用户的真实痛点掰开揉碎，死死锁住他们的注意力。归根结底，既要重视短期增长，也不能忽视长期口碑。",
+    "expectOk": false,
+    "expectViolations": [
+      "F03",
+      "F07",
+      "F10",
+      "F12"
+    ]
+  },
+  {
+    "id": "E02",
+    "genre": "公众号",
+    "note": "README_AFTER：干净改写",
+    "text": "做内容容易陷入一个误区：光盯着流量涨没涨，却不管读者信不信你。文章本身立不住，来再多人也留不下。\n\n与其硬追短期曝光，不如先把读者真正关心的问题讲明白。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E03",
+    "genre": "观点",
+    "note": "F01 三次同窗",
+    "text": "这不是工具问题，而是流程问题。这不是速度问题，而是标准问题。这不是表达问题，而是判断问题。",
+    "expectOk": false,
+    "expectViolations": [
+      "F01"
+    ]
+  },
+  {
+    "id": "E04",
+    "genre": "观点",
+    "note": "F01 单次只记 warning",
+    "text": "这不是预算问题，而是优先级没排对。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E05",
+    "genre": "营销",
+    "note": "F24 同段三词",
+    "text": "这次改版要赋能渠道，抓住用户痛点，形成业务闭环。",
+    "expectOk": false,
+    "expectViolations": [
+      "F24"
+    ]
+  },
+  {
+    "id": "E06",
+    "genre": "业务",
+    "note": "「痛点」单词不扣分",
+    "text": "用户反馈了三个具体的痛点，我们按流程逐条核对后修了两处。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E07",
+    "genre": "评论",
+    "note": "F25 多词同现",
+    "text": "众所周知，随着人工智能技术的快速发展，本文旨在讨论这一问题。",
+    "expectOk": false,
+    "expectViolations": [
+      "F25"
+    ]
+  },
+  {
+    "id": "E08",
+    "genre": "评论",
+    "note": "F25 单句不过线",
+    "text": "值得一提的是，这个现象在样本中出现了两次。",
+    "expectOk": true,
+    "expectViolations": [
+      "F25"
+    ]
+  },
+  {
+    "id": "E09",
+    "genre": "客服",
+    "note": "F26 两句",
+    "text": "希望这篇回答能对你有所帮助。如果你还有其他问题，请随时告诉我。",
+    "expectOk": false,
+    "expectViolations": [
+      "F26"
+    ]
+  },
+  {
+    "id": "E10",
+    "genre": "英文评论",
+    "note": "F27 三句口头禅",
+    "text": "Let's dive in. This is a deep dive. Here's the thing: it works.",
+    "expectOk": false,
+    "expectViolations": [
+      "F27"
+    ]
+  },
+  {
+    "id": "E11",
+    "genre": "英文评论",
+    "note": "F28 同段三词干",
+    "text": "The report calls the change pivotal, intricate and transformative.",
+    "expectOk": false,
+    "expectViolations": [
+      "F28"
+    ]
+  },
+  {
+    "id": "E12",
+    "genre": "英文技术",
+    "note": "常见英文词不扣分",
+    "text": "The algorithm is robust and crucial for the landscape. We measured it on 12 tasks.",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E13",
+    "genre": "技术",
+    "note": "带 URL 与数字的干净文本",
+    "text": "我们用了 3 个样本，跑了 15 分钟，结果写在 https://example.com/report 里。这段没有模板腔。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E14",
+    "genre": "评论",
+    "note": "F03 两句首",
+    "text": "简单来说：先核对数据。\n坦白讲：这里只做事实核对。",
+    "expectOk": false,
+    "expectViolations": [
+      "F03"
+    ]
+  },
+  {
+    "id": "E15",
+    "genre": "随笔",
+    "note": "F22 新结尾",
+    "text": "这次先核对数据。\n\n未来可期。",
+    "expectOk": true,
+    "expectViolations": [
+      "F22"
+    ]
+  },
+  {
+    "id": "E16",
+    "genre": "口语",
+    "note": "普通口语，无命中",
+    "text": "把这段贴到网上说清楚：用户要的是能退钱，客服说退不了。就这一件事。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E17",
+    "genre": "公文",
+    "note": "正式但干净",
+    "text": "此事可追溯至 2024 年 3 月。当事人提交了 12 份材料，均附于附件 3。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E18",
+    "genre": "纪要",
+    "note": "会议纪要，无命中",
+    "text": "本次会议定在 10 月 20 日 14:00 开。第一项：预算。第二项：排期。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E19",
+    "genre": "技术",
+    "note": "围栏代码豁免",
+    "text": "示例：\n\n```text\n这不是工具问题，而是流程问题。这不是速度问题，而是标准问题。这不是表达问题，而是判断问题。\n```\n\n上面只是格式。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E20",
+    "genre": "技术",
+    "note": "行内代码豁免",
+    "text": "行内代码 `一句话：这不是工具问题，而是流程问题。` 只是示例。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E21",
+    "genre": "技术",
+    "note": "URL 豁免",
+    "text": "参考 https://example.com/这不是-而是-一句话 即可。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E22",
+    "genre": "技术",
+    "note": "整个回答都是引用 — 不豁免",
+    "text": "> 这不是工具问题，而是流程问题。这不是速度问题，而是标准问题。这不是表达问题，而是判断问题。",
+    "expectOk": false,
+    "expectViolations": [
+      "F01"
+    ]
+  },
+  {
+    "id": "E23",
+    "genre": "技术",
+    "note": "HTML 注释豁免",
+    "text": "正文一段。\n\n<!-- 这不是工具问题，而是流程问题。 -->\n\n结束。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E24",
+    "genre": "评论",
+    "note": "F02 抽象关系词",
+    "text": "表面看到的是能力，真正起作用的是关系，那条线是资源。",
+    "expectOk": false,
+    "expectViolations": [
+      "F02"
+    ]
+  },
+  {
+    "id": "E25",
+    "genre": "评论",
+    "note": "F04 原句",
+    "text": "这账我认。这句话稳。",
+    "expectOk": false,
+    "expectViolations": [
+      "F04"
+    ]
+  },
+  {
+    "id": "E26",
+    "genre": "评论",
+    "note": "F07 单次 0.6 不到线",
+    "text": "死死锁住注意力。",
+    "expectOk": true,
+    "expectViolations": [
+      "F07"
+    ]
+  },
+  {
+    "id": "E27",
+    "genre": "评论",
+    "note": "F08 两句 1.2 不到线",
+    "text": "怕，但更怕失去。累，但值得。",
+    "expectOk": true,
+    "expectViolations": [
+      "F08"
+    ]
+  },
+  {
+    "id": "E28",
+    "genre": "评论",
+    "note": "F10 单句 0.8",
+    "text": "既要提升效率，也要保证质量。",
+    "expectOk": true,
+    "expectViolations": [
+      "F10"
+    ]
+  },
+  {
+    "id": "E29",
+    "genre": "评论",
+    "note": "F12 单次 0.4",
+    "text": "归根结底，这一步最重要。",
+    "expectOk": true,
+    "expectViolations": [
+      "F12"
+    ]
+  },
+  {
+    "id": "E30",
+    "genre": "随笔",
+    "note": "F22 旧结尾 0.5",
+    "text": "你值得被温柔以待。",
+    "expectOk": true,
+    "expectViolations": [
+      "F22"
+    ]
+  },
+  {
+    "id": "E31",
+    "genre": "营销",
+    "note": "F24 只有两个词，不够",
+    "text": "要赋能，还要闭环。",
+    "expectOk": true,
+    "expectViolations": []
+  },
+  {
+    "id": "E32",
+    "genre": "评论",
+    "note": "少数引用块豁免",
+    "text": "这是一段正常正文，讲的是排期和预算的安排，有细节也有判断，读起来平常。\n\n> 这不是工具问题，而是流程问题。\n\n后面继续写正常正文，讲排期。",
+    "expectOk": true,
+    "expectViolations": []
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "ai-writing-checkup",
+  "private": true,
+  "description": "中文写作的 AI 味自查、打分与改写 skill",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "de-ai-gate": "./gate.mjs"
+  },
+  "files": [
+    "gate.mjs",
+    "docs",
+    "skills",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/gate.test.mjs",
+    "eval:skill": "node skills/ai-writing-checkup/evals/run-skill-eval.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
